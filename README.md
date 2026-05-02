@@ -1,0 +1,1 @@
+# zazo-qr-register
